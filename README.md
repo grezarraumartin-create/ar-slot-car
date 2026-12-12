@@ -96,7 +96,7 @@ Video del recorrido: https://youtu.be/Pmt8wgBqABY
   - Añadir un sistema de creacion de pistas y modo multijugador
 
 ### Si el proyecto crece
-- Tendencia que sumaría: Computo Espacial. La pista formaria parte de tu casa una vez creada en la aplicacion y podras correr con tu familia y amigos
+- Tendencia que sumaría: Computo Espacial. El tamaño de la pista se adapta a la superficie del entorno, adaptandose al lugar y practicamiento convirtiendose en una parte del entorno
 - Para qué la usaría en mi experiencia: Aumentar la inmersion de la experiencia, emulando la sensacion de tener y usar una pista de Slot Car sin el tedio de armar, desarmar o mantener la pista o los autos
 
 ### Cómo se podría financiar o mostrar
