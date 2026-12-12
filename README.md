@@ -31,7 +31,14 @@ Slot Car AR · Realidades Extendidas y Experiencias Inmersivas · UGM · 2026
   - El jugador interactua con un boton para controlar la velocidad del vehiculo, esto se hiso para replicar la experiencia de los controles de los Slot Cars, que normalmente tenian solo un boton
   - El jugador tambien interactua con un boton de turbo para aumentar la velocidad y darle una decision de riesgo/recompensa. Vaz mas rapido por un intervalo corto de tiempo, pero es mas probable que salgas de la pista
 - Guion Espacial
-  El jugador entra a la escena y ve la pista, los botones y las luces en los carriles. Las luces llaman la atencion de jugador para que experimente y vea que pasa al interactuar con ellas, una vez hecho esto, los autos aparecen, el del jugador apareciendo en el carril seleccionado. Aqui es donde el jugador puede interactuar con los botones para comenzar la carrera. Si el jugador mantiene presionado el boton de aceleracion en las curvas, el auto se descarrila, indicandole que tiene que tener cuidado con su velocidad en las curvas
+  - El jugador entra a la escena y ve la pista, los botones y las luces en los carriles.
+  - Las luces llaman la atencion de jugador para que experimente y vea que pasa al interactuar con ellas.
+  - Cuando interactuas con las luces, los autos aparecen, el del jugador apareciendo en el carril seleccionado.
+  - El jugador interactua con los botones para comenzar la carrera.
+  - Presionar el boton del turbo aumenta mucho mas la velocidad
+  - Si el jugador va muy rapido por las curvas, el auto se descarrila, indicandole que tiene que tener cuidado con su velocidad en las curvas
+  - Comforme avanza la carrera, el jugador aprende cuando decacelerar y cuando usar el turbo
+  - Una vez completada 15 vueltas, la carrera termina y el juego te invita a jugar de nuevo
 
 ## 5 · Testing
 
@@ -51,7 +58,7 @@ Video del recorrido: https://youtu.be/Pmt8wgBqABY
   - El usuario presiona el boton "turbo" y gana mas velocidad
   - El usuario llega a la curva muy rapido y se sale de la pista
   - Con cada vuelta, el usuario aprende el momento exacto para frenar o usar el turbo
-  - Cuando llegan a la vuelta 15, la carrera se termina y pueden reiniciar
+  - Cuando llegan a la vuelta 15, la carrera se termina y el jugador puede reiniciar
 
 ### Sonido con audífonos
 - Resultado: Funciona correctamente
@@ -72,6 +79,7 @@ Video del recorrido: https://youtu.be/Pmt8wgBqABY
 ## 7 · Pendientes
 
 - Lo que falta, en orden de importancia.
+  - Probar el modo AR
   - Pulir los modelos de los autos y de la pista para que entren en el presupuesto de triangulos propuesto
   - Crear mapas UV para los autos y la pista
 
@@ -81,7 +89,11 @@ Video del recorrido: https://youtu.be/Pmt8wgBqABY
 - Lo que mi escena ya hace: Puedes elegir el carril, acelerar, frenar y usar el turbo. La mecanica de descarrilamiento esta implementada y se puede completar una carrera contra un oponente controlado por la CPU
 
 ### Siguiente versión
-- La primera mejora que haría, con lo que ya sé: Incorporar el estilo visual completo de la pista y añadir 2 oponentes controlados por la CPU. Probar la funcion de RA con un dispositivo compatible con la funcion, añadir un sistema de creacion de pistas y modo multijugador
+- La primera mejora que haría, con lo que ya sé: 
+  - Probar la funcion de RA con un dispositivo compatible con la funcion.
+  - Incorporar el estilo visual completo de la pista.
+  - Añadir 2 oponentes controlados por la CPU.
+  - Añadir un sistema de creacion de pistas y modo multijugador
 
 ### Si el proyecto crece
 - Tendencia que sumaría: Computo Espacial. La pista formaria parte de tu casa una vez creada en la aplicacion y podras correr con tu familia y amigos
