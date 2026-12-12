@@ -42,7 +42,7 @@ Slot Car AR · Realidades Extendidas y Experiencias Inmersivas · UGM · 2026
 
 ## 5 · Testing
 
-Video del recorrido: https://youtu.be/Pmt8wgBqABY
+Video del recorrido: https://youtu.be/K3HPeC6-P_Y
 
 ### Abrir el enlace en ventana privada
 - Resultado: Funciona correctamente
